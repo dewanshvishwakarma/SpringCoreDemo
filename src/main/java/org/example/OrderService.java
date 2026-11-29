@@ -9,10 +9,10 @@ public class OrderService {
     PaymentService paymentService;
 
 // this is constructor dependency injection
-//    @Autowired
-//    public OrderService(PaymentService paymentService){
-//        this.paymentService=paymentService;
-//    }
+    @Autowired
+    public OrderService(PaymentService paymentService){
+        this.paymentService=paymentService;
+    }
 
 
 // using setter method
